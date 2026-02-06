@@ -1,0 +1,580 @@
+/* ############# Global ########## */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif
+}
+
+:root {
+    --main-bg: #F5F5F5;
+    --main-color: #0077ff;
+    --main-color-hover: hsla(212, 90%, 75%, 0.939);
+    --main-bg-rgba: #0077ffb7;
+}
+html
+{
+    scroll-behavior: smooth;
+    scroll-padding: 67px;
+}
+/* ################ Navbar Section ################## */
+nav
+{
+    .item-hover
+    {
+        position: relative;
+    }
+    .item-hover::after
+    {
+        position: absolute;
+        content: "";
+        top: 90%;
+        left: 8px;
+        width: 0;
+        height: 2px;
+        background-color: #fff;
+        transition: all 1s;
+        -webkit-transition: all 1s;
+        -moz-transition: all 1s;
+        -ms-transition: all 1s;
+        -o-transition: all 0.2s;
+}
+.item-hover:not(.action):hover::after
+{
+    width: 65%;
+}
+    .item-hover.action::after
+    {
+        width: 65%;
+    }
+
+}
+/* ########### Header Section ########### */
+header {
+    height: 100vh;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url(../img/hero-bg.jpg);
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+
+
+    h1 {
+        font-size: 72px;
+        letter-spacing: 2px;
+    }
+
+    h4::before {
+        content: "";
+        animation-name: complete;
+        animation-duration: 10s;
+        animation-iteration-count: infinite;
+    }
+
+}
+
+@keyframes complete {
+    0% {
+        content: "D|";
+    }
+
+    1% {
+        content: "De|";
+    }
+
+    2% {
+        content: "Des|";
+    }
+
+    3% {
+        content: "Desi|";
+    }
+
+    4% {
+        content: "Desig|";
+    }
+
+    5% {
+        content: "Design|";
+    }
+
+    6% {
+        content: "Designe|";
+    }
+
+    7% {
+        content: "Designer |";
+    }
+
+    11% {
+        content: "Designe|";
+    }
+
+    12% {
+        content: "Design|";
+    }
+
+    13% {
+        content: "Desig|";
+    }
+
+    14% {
+        content: "Desi|";
+    }
+
+    15% {
+        content: "Des|";
+    }
+
+    16% {
+        content: "De|";
+    }
+
+    17% {
+        content: "Dev|";
+    }
+
+    18% {
+        content: "Deve|";
+    }
+
+    19% {
+        content: "Devel|";
+    }
+
+    20% {
+        content: "Develo|";
+    }
+
+    21% {
+        content: "Develop|";
+    }
+
+    22% {
+        content: "Develope|";
+    }
+
+    23% {
+        content: "Developer|";
+    }
+
+    24% {
+        content: "Developer |";
+    }
+
+    31% {
+        content: "Develope|";
+    }
+
+    32% {
+        content: "Develop|";
+    }
+
+    33% {
+        content: "Develo|";
+    }
+
+    34% {
+        content: "Devel|";
+    }
+
+    35% {
+        content: "Deve|";
+    }
+
+    36% {
+        content: "Dev|";
+    }
+
+    37% {
+        content: "De|";
+    }
+
+    38% {
+        content: "D|"
+    }
+
+    39% {
+        content: "|";
+    }
+
+    40% {
+        content: "F|";
+    }
+
+    41% {
+        content: "Fr|";
+    }
+
+    42% {
+        content: "Fre|";
+    }
+
+    43% {
+        content: "Free|";
+    }
+
+    44% {
+        content: "Freel|";
+    }
+
+    45% {
+        content: "Freela|";
+    }
+
+    46% {
+        content: "Freelan|";
+    }
+
+    47% {
+        content: "Freelanc|";
+    }
+
+    48% {
+        content: "Freelance|";
+    }
+
+    49% {
+        content: "Freelancer |";
+    }
+
+    59% {
+        content: "Freelance|";
+    }
+
+    60% {
+        content: "Freelanc|";
+    }
+
+    61% {
+        content: "Freelan|";
+    }
+
+    62% {
+        content: "Freela|";
+    }
+
+    63% {
+        content: "Freel|";
+    }
+
+    64% {
+        content: "Free|";
+    }
+
+    65% {
+        content: "Fre|";
+    }
+
+    66% {
+        content: "Fr|";
+    }
+
+    67% {
+        content: "F|";
+    }
+
+    68% {
+        content: "|";
+    }
+
+    69% {
+        content: "p|";
+    }
+
+    70% {
+        content: "ph|";
+    }
+
+    71% {
+        content: "phot|";
+    }
+
+    72% {
+        content: "photo|";
+    }
+
+    73% {
+        content: "photog|";
+    }
+
+    74% {
+        content: "photogr|";
+    }
+
+    75% {
+        content: "photogra|";
+    }
+
+    76% {
+        content: "photograp|";
+    }
+
+    77% {
+        content: "photograp|";
+    }
+
+    78% {
+        content: "photogrape|";
+    }
+
+    79% {
+        content: "photograper |";
+    }
+
+    88% {
+        content: "photogrape|";
+    }
+
+    89% {
+        content: "photograp|";
+    }
+
+    90% {
+        content: "photogra|";
+    }
+
+    91% {
+        content: "photogr|";
+    }
+
+    92% {
+        content: "photog|";
+    }
+
+    93% {
+        content: "photo|";
+    }
+
+    94% {
+        content: "phot|";
+    }
+
+    95% {
+        content: "pho|";
+    }
+
+    96% {
+        content: "ph|";
+    }
+
+    97% {
+        content: "|";
+    }
+
+    100% {
+        content: "|";
+    }
+
+}
+
+/* ############ Main Section ############# */
+main
+{
+    background-color: var(--main-bg);
+
+/* Section One */
+section.one {
+    .h-12 {
+            height: 12px;
+        }
+    h5 {
+        position: relative;
+    }
+
+    h5::after {
+        content: "";
+        top: 65%;
+        left: 0;
+        width: 20%;
+        height: 4px;
+        background-color: var(--main-color);
+        position: absolute;
+    }
+
+}
+
+
+/* Section Two */
+section.two {
+
+    .icon {
+        width: 100px;
+        height: 100px;
+        margin: auto;
+        border: 8px solid var(--main-color);
+        border-radius: 50%;
+        -webkit-border-radius: 50%;
+        -moz-border-radius: 50%;
+        -ms-border-radius: 50%;
+        -o-border-radius: 50%;
+        transition: all 1s;
+        -webkit-transition: all 1s;
+        -moz-transition: all 1s;
+        -ms-transition: all 1s;
+        -o-transition: all 1s;
+    }
+
+    .inner:hover .icon {
+        color: white;
+        background-color: var(--main-color);
+        border: 8px solid var(--main-color-hover);
+    }
+
+    p.under-line::after {
+        content: "";
+        top: 140%;
+        left: 45%;
+        width: 10%;
+        height: 5px;
+        background-color: var(--main-color);
+        position: absolute;
+    }
+}
+
+/* Section Three */
+section.three {
+    background-image: linear-gradient(var(--main-bg-rgba), var(--main-bg-rgba)), url(../img/counters-bg.jpg);
+    background-position: center center;
+    background-size: cover;
+
+    .icon {
+        width: 90px;
+        height: 90px;
+        margin: auto;
+        border: 8px solid var(--main-color-hover);
+        border-radius: 50%;
+        -webkit-border-radius: 50%;
+        -moz-border-radius: 50%;
+        -ms-border-radius: 50%;
+        -o-border-radius: 50%;
+    }
+
+}
+
+/* section Four */
+section.four {
+    img {
+        transition: all 1s;
+        -webkit-transition: all 1s;
+        -moz-transition: all 1s;
+        -ms-transition: all 1s;
+        -o-transition: all 1s;
+    }
+
+    .scal:hover img {
+        transform: scale(1.2);
+        -webkit-transform: scale(1.2);
+        -moz-transform: scale(1.2);
+        -ms-transform: scale(1.2);
+        -o-transform: scale(1.2);
+    }
+}
+
+/* Section Five */
+section.five {
+    .carousel {
+        background-image: linear-gradient(var(--main-bg-rgba), var(--main-bg-rgba)), url(../img/overlay-bg.jpg);
+        background-position: center center;
+        background-size: cover;
+        background-attachment: fixed;
+    }
+
+    img .img{
+        width: 100px;
+        height: 100px;
+    }
+    .carousel-indicators [data-bs-target] { 
+        width: 13px;
+        height: 13px;
+}
+.carousel-indicators {
+    bottom: 90px;
+}
+}
+
+/*  Section Six */
+section.six {
+    .card-footer img {
+        width: 30px;
+        height: 30px;
+    }
+
+    h5:hover {
+        color: var(--main-color);
+    }
+
+    h6 {
+        font-size: 11px;
+        position: absolute;
+        left: 50%;
+        transform: translate(-50%, -110%);
+        -webkit-transform: translate(-50%, -110%);
+        -moz-transform: translate(-50%, -110%);
+        -ms-transform: translate(-50%, -110%);
+        -o-transform: translate(-50%, -110%);
+    }
+
+}
+}
+/* ########## footer ########## */
+footer {
+
+    section.one {
+        background-image: linear-gradient(var(--main-bg-rgba), var(--main-bg-rgba)), url(../img/overlay-bg.jpg);
+        background-position: center center;
+        background-size: cover;
+
+        h3::after {
+            content: "";
+            top: 130%;
+            left: 0;
+            width: 20%;
+            height: 4px;
+            background-color: var(--main-color);
+            position: absolute;
+        }
+
+        .btn {
+            width: 180px;
+            height: 50px;
+            background-color: var(--main-color);
+            color: #fff;
+            border: none;
+            transition: 1s all;
+            -webkit-transition: 1s all;
+            -moz-transition: 1s all;
+            -ms-transition: 1s all;
+            -o-transition: 1s all;
+        }
+
+        .btn:hover {
+            background-color: #3393FF;
+            color: white;
+            box-shadow: 0 0 0 7px var(--main-color-hover)
+        }
+
+        .icons i {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            border: 4px solid var(--main-color);
+            transition: 1s all;
+            -webkit-transition: 1s all;
+            -moz-transition: 1s all;
+            -ms-transition: 1s all;
+            -o-transition: 1s all;
+            -webkit-border-radius: 50%;
+            -moz-border-radius: 50%;
+            -ms-border-radius: 50%;
+            -o-border-radius: 50%;
+        }
+
+        .icons i:hover {
+            color: white;
+            background-color: var(--main-color);
+            border: 4px solid var(--main-color-hover);
+        }
+    }
+
+}
